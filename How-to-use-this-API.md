@@ -111,7 +111,7 @@ The following function is for use with a custom `calc_cost` defined in your curr
 ### `Wallet.get_edition_extra_cost(card: Card) -> number`
 Returns the cost modifier of the given card's edition, if it has one. Otherwise, returns 0.
 
-## API Documentation: `Wallet.Currency`
+## `Wallet.Currency`
 This class has **no** class prefix.
 - **Required Parameters**:
 	- `key`
