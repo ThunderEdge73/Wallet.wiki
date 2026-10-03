@@ -131,10 +131,10 @@ This class has **no** class prefix.
 
 ## Methods
 ### `pre_ease_func(self: Wallet.Currency, mod: number, instant: boolean) -> number?`
-	- Return a number to preemptively modify the change in the currency.
+- Return a number to preemptively modify the change in the currency.
 ### `post_ease_func(self: Wallet.Currency, mod: number, instant: boolean)`
-	- Use this to add your own contexts related to changes in your currency.
+- Use this to add your own contexts related to changes in your currency.
 ### `custom_ease_func(self: Wallet.Currency, mod: number)`
-	- **_(ADVANCED)_** Define this to manually control the animations associated with changes in this currency.
+- **_(ADVANCED)_** Define this to manually control the animations associated with changes in this currency.
 ### `calc_cost(self: Wallet.Currency, card: Card, base_cost: number): number?`
-	- Calculate any changes to a card's currency cost here. The card's cost will be set to the returned value, or `base_cost` if no value is returned from this function.
+- Calculate any changes to a card's currency cost here. The card's cost will be set to the returned value, or `base_cost` if no value is returned from this function.
