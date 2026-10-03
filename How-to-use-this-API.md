@@ -1,4 +1,4 @@
-Make sure to add the latest version of Wallet as a dependency to your mod. In your mod's metadata json file, add `"Wallet (>=1.1.0)"` to the list of dependencies.
+Make sure to add the latest version of Wallet as a dependency to your mod. In your mod's metadata json file, add `"Wallet (>=1.2.5)"` to the list of dependencies. If your mod is on Thunderstore, you should also add "ThunderEdge-Wallet-1.2.5" as a dependency in your `manifest.json` file.
 Once you've finished that, you can initialize a currency as follows:
 ```lua
 Wallet.Currency({
