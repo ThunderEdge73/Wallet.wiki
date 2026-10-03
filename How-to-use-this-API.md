@@ -79,17 +79,17 @@ calc_currency_bonus = function(self, card)
 end
 ```
 
-## Utility Functions
+# Utility Functions
 
-### `Wallet.mod_buffer(currency: string, amt: number)`
+## `Wallet.mod_buffer(currency: string, amt: number)`
 Safely adds `amt` to the given currency's buffer. `currency` must be a full key of an existing currency, including the mod prefix.
-### `Wallet.mod_dollars_buffer(amt: number)`
+## `Wallet.mod_dollars_buffer(amt: number)`
 Safely adds `amt` to `G.GAME.dollar_buffer`.
-### `Wallet.reset_buffer(currency: string)`
+## `Wallet.reset_buffer(currency: string)`
 With the correct timing, resets the given currency's buffer to 0. `currency` must be a full key of an existing currency, including the mod prefix.
-### `Wallet.reset_dollars_buffer()`
+## `Wallet.reset_dollars_buffer()`
 With the correct timing, resets `G.GAME.dollar_buffer` to 0.
-### `Wallet.reset_buffers(...: string)`
+## `Wallet.reset_buffers(...: string)`
 Simultaneously resets the given currencies' buffers to 0. Each argument passed into this function must be a full key of an existing currency, including the mod prefix.
 
 > [!IMPORTANT]
@@ -108,10 +108,10 @@ Simultaneously resets the given currencies' buffers to 0. Each argument passed i
 
 The following function is for use with a custom `calc_cost` defined in your currency object.
 
-### `Wallet.get_edition_extra_cost(card: Card) -> number`
+## `Wallet.get_edition_extra_cost(card: Card) -> number`
 Returns the cost modifier of the given card's edition, if it has one. Otherwise, returns 0.
 
-## `Wallet.Currency`
+# `Wallet.Currency`
 This class has **no** class prefix.
 - **Required Parameters**:
 	- `key`
@@ -129,12 +129,12 @@ This class has **no** class prefix.
 	- `no_ui = nil` **_(ADVANCED)_** If set to true, will prevent this currency from showing up when hovering over your dollars. You should define your own visuals if this is set to true.
 	- `cashout_always_number = nil` If set to true, any time this currency appears in cashout, the amount will always be displayed with a number instead of individually displaying the symbol that represents the currency if the amount of currency does not exceed a certain threshold.
 
-### Methods
-- `pre_ease_func(self: Wallet.Currency, mod: number, instant: boolean) -> number?`
+## Methods
+### `pre_ease_func(self: Wallet.Currency, mod: number, instant: boolean) -> number?`
 	- Return a number to preemptively modify the change in the currency.
-- `post_ease_func(self: Wallet.Currency, mod: number, instant: boolean)`
+### `post_ease_func(self: Wallet.Currency, mod: number, instant: boolean)`
 	- Use this to add your own contexts related to changes in your currency.
-- `custom_ease_func(self: Wallet.Currency, mod: number)`
+### `custom_ease_func(self: Wallet.Currency, mod: number)`
 	- **_(ADVANCED)_** Define this to manually control the animations associated with changes in this currency.
-- `calc_cost(self: Wallet.Currency, card: Card, base_cost: number): number?`
+### `calc_cost(self: Wallet.Currency, card: Card, base_cost: number): number?`
 	- Calculate any changes to a card's currency cost here. The card's cost will be set to the returned value, or `base_cost` if no value is returned from this function.
